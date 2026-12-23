@@ -1,0 +1,16 @@
+contact_links:
+  - name: MuseScore Studio issue
+    url: https://github.com/musescore/MuseScore/issues/new/choose
+    about: >-
+      Click here if you have found a bug in MuseScore Studio (even if you think
+      the code can be traced to the framework), or if you have a feature request
+      for MuseScore Studio
+  - name: Audacity issue
+    url: https://github.com/audacity/audacity/issues/new/choose
+    about: >-
+      Click here if you have found a bug in Audacity (even if you think the code
+      can be traced to the framework), or if you have a feature request for
+      Audacity
+  - name: MuseHub or MuseSounds issue
+    url: https://support.musehub.com/
+    about: Get information and support for MuseHub apps and sounds
